@@ -1,0 +1,5 @@
+,base,fine-tuned,fine-tuned (no StopRepeats)
+valid_json,0.0,1.0,0.462
+valid_json_no_fence,0.95,1.0,0.462
+rougeL,0.19,0.354,0.256
+has_invented,0.088,0.462,0.45
