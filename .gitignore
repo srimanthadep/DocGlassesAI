@@ -1,0 +1,6 @@
+*.gguf
+lora_adapter*
+merged/
+outputs/
+llama*/
+*.log
